@@ -19,7 +19,7 @@ def parse_args():
         "--config",
         type=str,
         default=None,
-        help="Training configuration file.",
+        help="Pretrained training configuration.",
     )
     parser.add_argument(
         "--environment",
