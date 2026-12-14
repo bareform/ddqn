@@ -10,6 +10,7 @@ n_steps = 10000000
 learning_rate = 0.00025
 adam_beta1 = 0.9
 adam_beta2 = 0.999
+adam_eps = 0.00015
 buffer_size = 50000
 gamma = 0.99
 frame_skip = 4
