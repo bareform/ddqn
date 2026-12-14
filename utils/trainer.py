@@ -24,9 +24,9 @@ def parse_args():
     parser.add_argument(
         "--environment",
         type=str,
-        default="Breakout-v5",
-        choices=["Breakout-v5"],
-        help="ALE game to train on (default: Breakout-v5).",
+        default="breakout-v5",
+        choices=["breakout-v5", "pong-v5"],
+        help="Environment to train on. Must be one of: `breakout-v5`, `pong-v5` (default: breakout-v5).",
     )
     parser.add_argument(
         "--n_steps",
@@ -170,6 +170,12 @@ def main():
     if args.environment == "breakout-v5":
         env = gym.make(
             "ALE/Breakout-v5",
+            frameskip=1,
+            repeat_action_probability=0.0,
+        )
+    elif args.environment == "pong-v5":
+        env = gym.make(
+            "ALE/Pong-v5",
             frameskip=1,
             repeat_action_probability=0.0,
         )

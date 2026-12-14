@@ -38,6 +38,16 @@ After training for 10000000 steps, you can find results similiar to the gif at `
 
 <img src="assets/breakout-v5/breakout-v5.gif" width="512" alt="breakout">
 
+To train a `Pong-v5` DDQN:
+
+```
+python3 -m utils.trainer --config="./configs/pong-v5.toml"
+```
+
+After training for 2000000 steps, you can find results similiar to the gif at `./assets/pong-v5/pong-v5.gif`:
+
+<img src="assets/pong-v5/pong-v5.gif" width="512" alt="pong">
+
 You can download the pre-trained models [here](https://huggingface.co/luethan2025/ddqn) and use the provided Jupyter Notebook `inference.ipynb` to visualize the agents.
 
 ## Method
