@@ -14,7 +14,6 @@ adam_eps = 0.00015
 buffer_size = 50000
 gamma = 0.99
 frame_skip = 4
-repeat_action_probability = 0.0
 batch_size = 32
 learning_starts = 80000
 train_frequency = 4
