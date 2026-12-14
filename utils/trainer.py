@@ -167,7 +167,7 @@ def main():
 
     gym.register_envs(ale_py)
 
-    if args.environment == "Breakout-v5":
+    if args.environment == "breakout-v5":
         env = gym.make(
             "ALE/Breakout-v5",
             frameskip=1,
