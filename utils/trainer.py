@@ -435,7 +435,6 @@ def main():
             "ddqn": model.state_dict(),
             "environment": args.environment,
             "state_dim": state_dim,
-            "state_shape": tuple(env.observation_space.shape),
             "action_dim": action_dim,
             "W": args.W,
             "depth": args.depth,
