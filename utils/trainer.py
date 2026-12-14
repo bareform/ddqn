@@ -433,7 +433,6 @@ def main():
             "action_dim": action_dim,
             "W": args.W,
             "depth": args.depth,
-            "training_step": args.n_steps,
         },
         os.path.join(
             checkpoint_dir,
