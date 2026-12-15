@@ -48,6 +48,16 @@ After training for 2000000 steps, you can find results similiar to the gif at `.
 
 <img src="assets/pong-v5/pong-v5.gif" width="512" alt="pong">
 
+To train a `SpaceInvaders-v5` DDQN:
+
+```
+python3 -m utils.trainer --config="./configs/spaceinvaders-v5.toml"
+```
+
+After training for 10000000 steps, you can find results similiar to the gif at `./assets/spaceinvaders-v5/spaceinvaders-v5.gif`:
+
+<img src="assets/spaceinvaders-v5/spaceinvaders-v5.gif" width="512" alt="spaceinvaders">
+
 You can download the pre-trained models [here](https://huggingface.co/luethan2025/ddqn) and use the provided Jupyter Notebook `inference.ipynb` to visualize the agents.
 
 ## Method
